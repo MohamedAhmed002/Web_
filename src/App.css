@@ -1,0 +1,106 @@
+.skill-bx {
+  background: #151515;
+  border-radius: 64px;
+  text-align: center;
+  padding: 60px 50px;
+  margin-top: -60px;
+  position: relative;
+}
+
+.skill h2 {
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.skill p {
+  color: #B8B8B8;
+  font-size: 18px;
+  letter-spacing: 0.8px;
+  line-height: 1.5em;
+  margin: 14px 0 75px 0;
+}
+
+.skill-slider {
+  width: 80%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.carousel-item-padding-40-px {
+  padding: 0 20px;
+}
+
+.circular-progress-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.percentage-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.skill-name {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.custom-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #fff;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.custom-arrow:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.left-arrow {
+  left: -60px;
+}
+
+.right-arrow {
+  right: -60px;
+}
+
+.background-image-left {
+  top: 28%;
+  position: absolute;
+  bottom: 0;
+  width: 40%;
+  z-index: -4;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .left-arrow {
+    left: -30px;
+  }
+  .right-arrow {
+    right: -30px;
+  }
+  
+  .skill-slider {
+    width: 90%;
+  }
+}
